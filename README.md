@@ -1,6 +1,5 @@
 # AWS Cost Optimization: Sandbox Environment Budget Alerting with Email Notifications  
 
-```markdown
 # AWS Sandbox Cost Monitoring with Budgets & Email Alerts
 
 This guide explains how to set up an AWS Budget that monitors only your sandbox/non-production resources and sends you email alerts when costs approach or exceed your defined limit (e.g., $10 / ₹500 per month).
