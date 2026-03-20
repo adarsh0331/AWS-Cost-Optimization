@@ -189,3 +189,5 @@ resource "aws_sns_topic" "sandbox_alerts" {
 - Set up multiple budgets if you have dev/test/staging
 - Enable AWS Cost Anomaly Detection for extra safety
 - Review Cost Explorer monthly even with alerts
+
+
